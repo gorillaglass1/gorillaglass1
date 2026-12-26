@@ -102,6 +102,12 @@
 <li>SQLD (SQL 개발자) · 준비 중</li>
 </ul>
 
+<h3>🐍 Contributions</h3>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gorillaglass1/gorillaglass1/output/snake-dark.svg">
+<img src="https://raw.githubusercontent.com/gorillaglass1/gorillaglass1/output/snake.svg" width="100%" alt="컨트리뷰션 그래프를 먹는 뱀 애니메이션">
+</picture>
+
 <p align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:2C7DA0,100:0F2027&amp;height=100&amp;section=footer" width="100%" alt="">
 </p>
